@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/bot2/:path*",
+      "destination": "http://78.154.103.22:16096/:path*"
+    }
+  ]
+}
