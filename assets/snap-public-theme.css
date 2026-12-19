@@ -1,0 +1,186 @@
+html.snap-public,
+html.snap-public.dark,
+html.snap-public.buyer-theme,
+html.snap-public.dark.buyer-theme,
+html.snap-public.theme-violet,
+html.snap-public.theme-emerald,
+html.snap-public.theme-rose {
+  --background: 0 0% 4% !important;
+  --foreground: 48 40% 96% !important;
+  --card: 0 0% 8% !important;
+  --card-foreground: 48 40% 96% !important;
+  --popover: 0 0% 8% !important;
+  --popover-foreground: 48 40% 96% !important;
+  --primary: 54 100% 50% !important;
+  --primary-foreground: 0 0% 6% !important;
+  --secondary: 45 18% 12% !important;
+  --secondary-foreground: 48 30% 92% !important;
+  --muted: 45 12% 11% !important;
+  --muted-foreground: 45 10% 62% !important;
+  --accent: 54 100% 50% !important;
+  --accent-foreground: 0 0% 6% !important;
+  --border: 45 16% 18% !important;
+  --input: 45 14% 14% !important;
+  --ring: 54 100% 50% !important;
+  --destructive: 0 84% 60% !important;
+  --destructive-foreground: 0 0% 100% !important;
+  color-scheme: dark;
+}
+
+html.snap-public .bg-primary,
+html.snap-public.buyer-theme .bg-primary {
+  background-color: #fffc00 !important;
+  color: #111 !important;
+}
+
+html.snap-public .text-primary,
+html.snap-public.buyer-theme .text-primary {
+  color: #fffc00 !important;
+}
+
+html.snap-public .border-primary,
+html.snap-public.buyer-theme .border-primary {
+  border-color: #fffc00 !important;
+}
+
+html.snap-public body {
+  background-color: #0a0a0a;
+  color: #f7f4e8;
+}
+
+html.snap-public body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 70% 45% at 50% -8%, rgba(255, 252, 0, 0.18), transparent 58%),
+    radial-gradient(ellipse 40% 35% at 100% 85%, rgba(255, 200, 0, 0.08), transparent 55%),
+    radial-gradient(ellipse 35% 30% at 0% 70%, rgba(255, 252, 0, 0.05), transparent 50%);
+}
+
+html.snap-public #root {
+  position: relative;
+  z-index: 1;
+}
+
+html.snap-public .max-w-sm {
+  max-width: 28rem;
+}
+
+html.snap-public .snap-logo-wrap {
+  width: 5rem !important;
+  height: 5rem !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-top: 1.4rem !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1.5rem !important;
+  overflow: visible !important;
+  position: relative;
+  box-shadow: 0 0 0 2px rgba(255, 252, 0, 0.85), 0 10px 32px rgba(255, 252, 0, 0.22);
+}
+
+html.snap-public .snap-logo-wrap::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: -14px;
+  top: -22px;
+  width: 72px;
+  height: 86px;
+  pointer-events: none;
+  background: url("/assets/xmas-hat.png") center / contain no-repeat;
+  filter: drop-shadow(0 2px 1px rgba(0, 0, 0, 0.35));
+}
+
+html.snap-public img[alt="Snapchat+"] {
+  width: 5rem !important;
+  height: 5rem !important;
+  max-width: 5rem !important;
+  margin: 0 auto !important;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border-radius: 1.5rem;
+  display: block;
+}
+
+html.snap-public input[type="tel"],
+html.snap-public input[type="text"],
+html.snap-public input:not([type]) {
+  color: #f7f4e8 !important;
+}
+
+html.snap-public .bg-white\/5 {
+  background-color: rgb(255 252 0 / 0.06) !important;
+}
+
+html.snap-public .border-white\/10 {
+  border-color: rgb(255 252 0 / 0.2) !important;
+}
+
+html.snap-public .xmas-lights {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  width: 100%;
+  height: 64px;
+  pointer-events: none;
+}
+
+html.snap-public .xmas-lights svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+html.snap-public .xmas-bulb {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, 0);
+  animation: xmas-switch 1.45s steps(2, end) infinite;
+}
+
+@keyframes xmas-switch {
+  0%, 46% { opacity: 1; }
+  54%, 100% { opacity: 0.16; }
+}
+
+@keyframes wait-time-blink {
+  0%, 45% {
+    background-color: #fffc00;
+    border-color: #fffc00;
+    box-shadow: 0 0 18px rgba(255, 252, 0, 0.85);
+  }
+  55%, 100% {
+    background-color: rgba(255, 252, 0, 0.08);
+    border-color: #fffc00;
+    box-shadow: 0 0 0 rgba(255, 252, 0, 0);
+  }
+}
+
+.wait-time-blink {
+  animation: wait-time-blink 0.7s steps(1, end) infinite !important;
+  -webkit-animation: wait-time-blink 0.7s steps(1, end) infinite !important;
+  border-color: #fffc00 !important;
+}
+
+.wait-time-blink span,
+.wait-time-blink svg {
+  animation: wait-time-ink 0.7s steps(1, end) infinite !important;
+  -webkit-animation: wait-time-ink 0.7s steps(1, end) infinite !important;
+}
+
+@keyframes wait-time-ink {
+  0%, 45% { color: #111111; }
+  55%, 100% { color: #fffc00; }
+}
+
